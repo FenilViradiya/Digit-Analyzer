@@ -2,7 +2,7 @@
 app.py — Streamlit frontend for handwritten digit recognition.
 
 Upload an image of a handwritten digit (0-9) and this app uses the CNN
-model trained in 02-CNN.ipynb (via train_model.py) to predict which
+model trained in Digit-Analyzer.ipynb (via train_model.py) to predict which
 digit it is.
 
 Setup:
